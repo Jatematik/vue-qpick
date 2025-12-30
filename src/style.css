@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import 'tailwindcss';
+
+@theme {
+  --font-montserrat: 'Montserrat', sans-serif;
+  --color-main-bg: #eaeaea;
+  --banner-position: bottom -1.5rem right 8rem;
+  --cart-height: calc(100vh - 224px);
+}
+
+.container {
+  max-width: 1110px;
+  margin: auto;
+  padding: 0 24px;
+}
